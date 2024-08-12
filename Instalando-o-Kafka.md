@@ -25,20 +25,19 @@ Em um terminal linux execute os comandos abaixo:
 
 `source ~/.bashrc`
 
-== Configurações ==
- vi /var/lib/confluent-7.2.8/etc/kafka/server.properties
+## Configurações 
+
+`vi /var/lib/confluent-7.2.8/etc/kafka/server.properties`
 
 Altere as linha: 
- log.dirs=/tmp/kafka-logs
+`log.dirs=/tmp/kafka-logs`
 
 Editar o arquivo de configuração global do kafka-connect: 
- vi /var/lib/confluent-7.2.8/etc/kafka/connect-distributed.properties
+`vi /var/lib/confluent-7.2.8/etc/kafka/connect-distributed.properties`
 
 <pre>
-
 # plugin.path=/usr/local/share/java,/usr/local/share/kafka/plugins,/opt/connectors,
 plugin.path=/var/lib/confluent-7.2.8/share/java
-
 
 # Configurações de tolerância a falhas e Dead Letter Queue
 errors.tolerance=all
