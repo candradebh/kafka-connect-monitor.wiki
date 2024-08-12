@@ -266,13 +266,13 @@ WantedBy=multi-user.target
 
 Serviço rodando basta acessá-lo pelo link http://10.90.0.35:8080/
 
-### Recarregar, cadastrar, monitorar os serviços
+## Recarregar, cadastrar, monitorar os serviços
 
-Recarregar serviços: 
+### Recarregar serviços: 
 
  sudo systemctl daemon-reload
 
-==== Habilitando os servicos criados ====
+### Habilitando os servicos criados 
  
 <pre>
 sudo systemctl enable confluent-zookeeper
@@ -282,7 +282,7 @@ sudo systemctl enable confluent-kafka-connect
 sudo systemctl enable akhk
 </pre>
  
-==== Inicando os serviços ==== 
+### Inicando os serviços
 <pre>
 sudo systemctl start confluent-zookeeper
 sudo systemctl start confluent-kafka
@@ -291,7 +291,7 @@ sudo systemctl start confluent-kafka-connect
 sudo systemctl start akhk
 </pre>
 
-==== Verificando os serviços ==== 
+### Verificando os serviços 
 <pre>
 sudo systemctl status confluent-zookeeper
 sudo systemctl status confluent-kafka
@@ -300,7 +300,7 @@ sudo systemctl status confluent-kafka-connect
 sudo systemctl status akhk
 </pre>
 
-==== Pausando os serviços ==== 
+### Pausando os serviços
 <pre>
 sudo systemctl stop confluent-zookeeper
 sudo systemctl stop confluent-kafka
