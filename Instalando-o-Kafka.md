@@ -61,3 +61,20 @@ producer.max.request.size=20971520
 producer.override.max.request.size=20971520
 
 </pre>
+
+
+## Conectores 
+
+### JDBC
+
+### Debezium
+Referência: ref: https://debezium.io/documentation/reference/stable/install.html 
+ 
+`wget https://repo1.maven.org/maven2/io/debezium/debezium-connector-postgres/2.5.1.Final/debezium-connector-postgres-2.5.1.Final-plugin.tar.gz`
+
+`tar -xvf debezium-connector-postgres-2.5.1.Final-plugin.tar.gz --directory=/var/lib/confluent-7.2.8/share/java`
+
+### BIGQUERY 
+**Github:** https://github.com/confluentinc/kafka-connect-bigquery
+
+
