@@ -1,7 +1,3 @@
-# Cadastrando connectores dos Clientes
-
-A forma mais fácil de manter e cadastrar é utilizando uma ferramenta de API REST, eu utilizei o PostMan.
-
 ## Cliente 1
 
 ### Connector Postgres (source)
